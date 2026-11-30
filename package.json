@@ -1,7 +1,7 @@
 {
-  "name": "oopbuy-spreadsheet-budget",
+  "name": "kakobuyspreadsheet-polska",
   "version": "1.0.0",
-  "description": "Oopbuy Spreadsheet budget data and navigation directory",
+  "description": "Independent Kakobuy spreadsheet navigation for buyers in Poland: budget, winter and brand shortcuts plus a plain-English guide to shipping, 23% VAT and customs checks.",
   "type": "module",
   "scripts": {
     "dev": "vitepress dev",

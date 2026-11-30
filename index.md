@@ -1,140 +1,107 @@
 ---
-title: Best Oopbuy Budget Spreadsheet 2026 | 2,500+ Affordable Finds with QC Photos
+title: "Kakobuy Spreadsheet Polska | Poland Shipping, VAT & Customs Guide + Budget Finds"
+description: "Independent Kakobuy spreadsheet navigation for buyers in Poland: budget, winter and brand shortcuts plus a plain-English guide to shipping, 23% VAT and customs checks."
+aside: false
 ---
+<div class="pl-page">
+<header class="pl-hero">
+<div class="pl-flag" aria-hidden="true"><i></i><i></i></div>
+<p class="pl-kicker">KAKOBUY SPREADSHEET · POLSKA</p>
+<h1>Kakobuy finds, planned around <em>Poland</em> delivery costs</h1>
+<p class="pl-lead">An independent navigation site for buyers in Poland. Open ready-made Kakobuy filters by budget, season and brand, then read the shipping, VAT and customs checklist below before you order anywhere.</p>
+<div class="pl-cta"><a class="pl-btn pl-primary" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy">Browse all Kakobuy finds ↗</a><a class="pl-btn" href="#poland-shipping">Poland shipping guide ↓</a></div>
+<ul class="pl-facts"><li><b>23%</b><span>Poland standard VAT rate</span></li><li><b>USD</b><span>Item prices shown in dollars</span></li><li><b>0</b><span>Orders handled by this site</span></li></ul>
+</header>
 
-<div class="oopbuy-page">
-<div class="sticky-offer" role="note">
-<span>🎁 New User Bonus: Claim your 20% Shipping Discount + $500 Coupon Bundle before ordering</span>
-<a class="text-button" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy">Claim Now &amp; Browse Store →</a>
-</div>
-<section class="reference-hero">
-<p class="hero-count">OOPBUY SPREADSHEET · BUDGET FINDER</p>
-<h1>Oopbuy Budget Spreadsheet (2026 Updated)</h1>
-<p class="hero-subtitle">Over 2,500+ hand-picked budget finds with real warehouse QC photos &amp; live USD prices. Every link is tested, verified for value-for-money, and updated weekly to remove dead links.</p>
-<div class="status-row" aria-label="Directory status">
-<span class="status-chip"><i aria-hidden="true"></i> Live directory</span>
-<span class="status-chip">↗ Direct external links</span>
-<span class="status-chip">USD pricing · QC photos</span>
-</div>
-<div class="hero-actions">
-<a class="hero-action primary-action" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy">Sign Up &amp; Unlock Shipping Coupons →</a>
-<a class="hero-action secondary-action" href="#how-to-order">⚡ How to Order · 30s</a>
+<section class="pl-section" id="shortcuts">
+<p class="pl-label">QUICK ROUTES</p>
+<h2>Start from a budget or season</h2>
+<p class="pl-intro">Each tile opens the external product directory with the Kakobuy filter already applied. Filters combine with AND, so a tile such as Winter Jackets shows jackets suited to winter only.</p>
+<div class="pl-tiles">
+<a class="pl-tile" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;price=under-10"><span class="pl-num">01</span><strong>Under $10</strong><small>Cheapest first look</small></a>
+<a class="pl-tile" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;price=under-20"><span class="pl-num">02</span><strong>Under $20</strong><small>Everyday budget</small></a>
+<a class="pl-tile" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;price=under-30"><span class="pl-num">03</span><strong>Under $30</strong><small>Room for better pieces</small></a>
+<a class="pl-tile" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;category=jackets&amp;season=winter"><span class="pl-num">04</span><strong>Winter Jackets</strong><small>Polish winters are long</small></a>
+<a class="pl-tile" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;category=hoodies&amp;season=winter"><span class="pl-num">05</span><strong>Winter Hoodies</strong><small>Layering basics</small></a>
+<a class="pl-tile" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;category=sweaters&amp;season=autumn,winter"><span class="pl-num">06</span><strong>Sweaters</strong><small>Knitwear for autumn</small></a>
+<a class="pl-tile" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;category=sneakers&amp;price=under-30"><span class="pl-num">07</span><strong>Sneakers under $30</strong><small>Footwear on a budget</small></a>
+<a class="pl-tile" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;category=tees,shorts&amp;season=summer"><span class="pl-num">08</span><strong>Tees &amp; Shorts</strong><small>Summer wardrobe</small></a>
+<a class="pl-tile" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;category=bags"><span class="pl-num">09</span><strong>Bags</strong><small>Backpacks and carry</small></a>
+<a class="pl-tile" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;use=streetwear"><span class="pl-num">10</span><strong>Streetwear</strong><small>Everyday street looks</small></a>
+<a class="pl-tile" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;use=school"><span class="pl-num">11</span><strong>School &amp; Uni</strong><small>Backpacks, basics</small></a>
+<a class="pl-tile" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;sort=newest"><span class="pl-num">12</span><strong>Newest checked</strong><small>Recently re-checked prices</small></a>
 </div>
 </section>
 
-<section id="quick-finder" class="finder-panel" aria-label="Search and quick actions">
-<div class="finder-heading">
-<p class="section-label">QUICK FINDER</p>
-<h2>Choose a clear shortcut</h2>
+<section class="pl-section pl-alt" id="poland-shipping">
+<p class="pl-label">POLAND SHIPPING DESK</p>
+<h2>What to check before shipping to Poland</h2>
+<p class="pl-intro">The item price is only part of the cost. Poland is in the EU, so imported parcels are checked against EU customs and VAT rules. The points below are general orientation, not legal or tax advice.</p>
+<div class="pl-cards">
+<article><h3>1. VAT on imports</h3><p>Poland's standard VAT rate is 23%. Goods imported from outside the EU are generally subject to import VAT, even for low-value parcels. Some routes collect it at checkout or through a seller scheme, others collect it from you at delivery. Confirm which applies before paying.</p></article>
+<article><h3>2. Customs duty and the parcel value</h3><p>EU rules for low-value parcels have been changing. Whether duty applies, and how much, depends on the declared value, the product type and the rules in force on the day of import. Check the current EU and Polish customs guidance for your order date.</p></article>
+<article><h3>3. Shipping line and last mile</h3><p>Different shipping lines have different delivery times, tracking quality and handover to a local carrier in Poland. Compare the options shown on the Kakobuy destination page for Poland, including whether duties are included or collected on delivery.</p></article>
+<article><h3>4. Weight and volume</h3><p>International freight is billed by weight or volume. Winter jackets and shoe boxes take up the most space. Ask the destination about packaging options that reduce volume before you pay for shipping.</p></article>
+<article><h3>5. Declared value and parcel contents</h3><p>Parcels must be declared accurately. Do not ask anyone to under-declare value or mislabel contents; it can lead to customs delays, extra charges or seizure.</p></article>
+<article><h3>6. Returns and after-sales</h3><p>Returning goods from Poland to China is rarely cheap. Check measurements carefully before ordering and read the destination's refund and exchange terms.</p></article>
 </div>
-<div class="filter-row" aria-label="Budget shortcuts">
-<span class="filter-caption">Budget</span>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&price=all">All Prices</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&price=under-10">Under $10</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&price=under-20">Under $20</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&price=under-25">Under $25</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&price=under-30">Under $30</a>
+<div class="pl-formula"><strong>Rule of thumb:</strong> estimated total = item price + domestic China shipping + international shipping + import VAT (23% where applicable) + any customs duty + service fees. Compare this total, not the item price alone.</div>
+</section>
+
+<section class="pl-section" id="cold">
+<p class="pl-label">FOR POLISH WEATHER</p>
+<h2>Seasonal shortcuts</h2>
+<div class="pl-seasons">
+<a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;season=winter"><b>Winter</b><span>Coats, hoodies, knitwear</span></a>
+<a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;season=spring,autumn"><b>Spring &amp; Autumn</b><span>Shirts, light jackets, sneakers</span></a>
+<a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;season=summer"><b>Summer</b><span>Tees, shorts, sandals</span></a>
+<a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;season=all-season"><b>All-season</b><span>Bags, watches, accessories</span></a>
 </div>
-<div class="filter-row" aria-label="Seasonal shortcuts">
-<span class="filter-caption">Season</span>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=hoodies&season=winter">Winter Hoodies</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=jackets&season=winter">Winter Jackets</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=tees&season=summer">Summer Tees</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=sneakers&season=summer">Summer Sneakers</a>
-</div>
-<div class="filter-row" aria-label="Category shortcuts">
-<span class="filter-caption">Category</span>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=sneakers&price=under-20">Budget Sneakers</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=hoodies">Hoodies</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=jackets">Jackets</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=bags">Bags</a>
+<p class="pl-note">Season tags on the directory are derived from product sub-categories unless real season data is available, so treat them as a starting point.</p>
+</section>
+
+<section class="pl-section pl-alt" id="brands">
+<p class="pl-label">BRAND SHORTCUTS</p>
+<h2>Open a brand view</h2>
+<p class="pl-intro">Brand names are navigation labels only. They do not imply authorization, authenticity or endorsement.</p>
+<div class="pl-brands">
+<a class="pl-brand" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;brand=nike">Nike</a>
+<a class="pl-brand" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;brand=adidas">adidas</a>
+<a class="pl-brand" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;brand=jordan">Jordan</a>
+<a class="pl-brand" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;brand=stone-island">Stone Island</a>
+<a class="pl-brand" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;brand=off-white">Off-White</a>
+<a class="pl-brand" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;brand=moncler">Moncler</a>
+<a class="pl-brand" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;brand=Arc%27teryx">Arc'teryx</a>
+<a class="pl-brand" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;brand=eric-emanuel">Eric Emanuel</a>
+<a class="pl-brand" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;brand=burberry">Burberry</a>
+<a class="pl-brand" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;brand=prada">Prada</a>
 </div>
 </section>
 
-<section class="button-section">
-<p class="section-label">CATEGORY DIRECTORY</p>
-<h2>Browse Oopbuy finds by budget and category</h2>
-<p class="section-intro">Start with a price range or category to open the matching external view. Prices, availability, and product records can change at the destination.</p>
-<div class="category-list">
-<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;price=under-10"><span>01</span><strong>Under $10</strong><small>Lowest-budget finds</small><b>↗</b></a>
-<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;price=under-20"><span>02</span><strong>Under $20</strong><small>Everyday value picks</small><b>↗</b></a>
-<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=sneakers&amp;price=under-20"><span>03</span><strong>👟 Budget Sneakers</strong><small>Under $20 footwear</small><b>↗</b></a>
-<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=hoodies"><span>04</span><strong>👕 Hoodies &amp; Sweaters</strong><small>Open hoodie data</small><b>↗</b></a>
-<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=tees,shorts&amp;season=summer"><span>05</span><strong>👕 Tees &amp; Shorts</strong><small>Summer casualwear data</small><b>↗</b></a>
-<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=jackets&amp;season=winter"><span>06</span><strong>🧥 Winter Jackets</strong><small>Cold-weather outerwear</small><b>↗</b></a>
-<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;category=bags&amp;platform=oopbuy"><span>07</span><strong>🎒 Bags &amp; Accessories</strong><small>Open bags and accessories</small><b>↗</b></a>
-<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy"><span>08</span><strong>All Finds</strong><small>Open the complete data view</small><b>↗</b></a>
-</div>
-</section>
-
-<section class="content-section">
-<p class="section-label">BRAND DIRECTORY</p>
-<h2>Open a brand-filtered view</h2>
-<p class="section-intro">These buttons open external data views. Brand names are navigation labels only and do not imply authorization, authenticity, or endorsement.</p>
-<div class="brand-list">
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=nike">Nike</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=adidas">adidas</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=jordan">Jordan</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=amiri">AMIRI</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=burberry">Burberry</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=gucci">Gucci</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=prada">Prada</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=moncler">Moncler</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=stone-island">Stone Island</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=off-white">Off-White</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=louis-vuitton">Louis Vuitton</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=chrome-hearts">Chrome Hearts</a>
-</div>
-</section>
-
-<section id="how-to-order" class="content-section steps-section">
-<p class="section-label">HOW TO USE</p>
-<h2>How to order in three checks</h2>
-<div class="steps-list">
-<div class="step-item"><span>01</span><div><h3>Open a directory link</h3><p>Select a category, budget shortcut, or brand button to open the external data view.</p></div></div>
-<div class="step-item"><span>02</span><div><h3>Review the current record</h3><p>Check the destination page for the current link, size information, price, availability, and any available QC material.</p></div></div>
-<div class="step-item"><span>03</span><div><h3>Confirm before checkout</h3><p>Sign in and complete purchasing only on the linked third-party destination. Confirm shipping, fees, and policies there.</p></div></div>
-</div>
-<a class="wide-cta" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy">Open Oopbuy Data View ↗</a>
-</section>
-
-<section class="empty-state content-section">
-<p class="section-label">NO MATCH?</p>
-<h2>No exact match found?</h2>
-<p>No exact matches are shown here for a search term. Try a broader keyword, open Trending or All Finds, and verify the current external records.</p>
-<div class="empty-actions"><a class="text-button" href="#quick-finder">Reset filters</a><a class="text-button" href="https://discord.com/">Request an item ↗</a></div>
-</section>
-
-<section class="content-section guide-section">
-<p class="section-label">BUDGET BUYING GUIDE</p>
-<h2>How to shop smarter with an Oopbuy budget spreadsheet</h2>
-<p>Finding a low product price is only one part of a budget order. This guide helps you compare current records, check available QC material, choose a sensible size, and estimate the delivered cost before you commit.</p>
-<h3>Why use an Oopbuy budget spreadsheet?</h3>
-<p>This independent directory is designed to reduce the friction of searching across Weidian, Taobao, 1688, and similar marketplaces. Category shortcuts, USD price labels, and available warehouse QC photos can help you reach a current external record faster. Always confirm the latest price, link status, measurements, and shipping terms on the destination page.</p>
-<h3>Five steps for a lower-cost order</h3>
-<ol>
-<li><strong>Claim the new-user offer.</strong> Open the destination through the CTA above and review the current account and shipping promotions before ordering.</li>
-<li><strong>Check QC photos.</strong> Review available warehouse images and look at stitching, materials, labels, color, and visible defects rather than relying only on a thumbnail.</li>
-<li><strong>Measure before choosing a size.</strong> Compare the product page's chest, length, shoulder, waist, or insole measurements with a garment or shoe that already fits you.</li>
-<li><strong>Reduce avoidable shipping volume.</strong> Where the destination offers it, consider removing shoe boxes, using vacuum packaging for suitable garments, or requesting a parcel rehearsal so the estimated freight is clearer.</li>
-<li><strong>Compare delivery options.</strong> Select a route that fits your destination, delivery time, tax treatment, and tracking needs. Confirm the final shipping charge, duties, and carrier terms before payment.</li>
+<section class="pl-section" id="how">
+<p class="pl-label">HOW TO USE</p>
+<h2>Three steps</h2>
+<ol class="pl-steps">
+<li><b>Open a filtered view.</b> Pick a budget, season or brand route. Links open the external directory with platform=kakobuy applied.</li>
+<li><b>Check the current record.</b> Read price, sizing, link status and any available photos on the destination. Prices and availability change.</li>
+<li><b>Estimate the Poland total.</b> Add shipping, import VAT and any duty using the checklist above, then decide.</li>
 </ol>
-<h3>Frequently asked questions</h3>
-<p><strong>How often are the links reviewed?</strong><br />The directory is intended to be reviewed weekly so inactive links can be removed and useful budget categories can be refreshed. External price, stock, image, and shipping information can change at any time.</p>
-<p><strong>Does a low item price equal a low final cost?</strong><br />Not necessarily. International shipping, packaging, taxes, exchange rates, service fees, and minimum charges can change the delivered total. Compare the complete estimate rather than the item price alone.</p>
-<p><strong>Does this site sell the listed products?</strong><br />No. Oopbuy Spreadsheet Budget is an independent discovery and navigation resource. It does not process orders, payments, warehouse inspections, shipping, refunds, or after-sales support.</p>
 </section>
 
-<section class="content-section transparency-section">
-<p class="section-label">TRANSPARENCY</p>
-<h2>Independent directory disclaimer</h2>
-<p>Oopbuy Spreadsheet Budget is an independent data and navigation tool. It does not sell physical products, process payments, handle orders, operate warehouses, arrange shipping, or provide refunds or after-sales support. Links lead to third-party destinations. Prices, availability, images, sizing, shipping charges, taxes, and policies may change; verify current details on the destination page before making a decision.</p>
-<p>Brand names and product images, where shown by external destinations, belong to their respective owners. This site does not claim official authorization, authenticity, quality assurance, or a purchasing guarantee. Commercial or affiliate links, if used, must be disclosed and marked with <code>rel="sponsored"</code>.</p>
+<section class="pl-section pl-alt" id="faq">
+<p class="pl-label">FAQ</p>
+<h2>Questions from Polish buyers</h2>
+<details><summary>Does this site sell products or ship to Poland?</summary><p>No. Kakobuy Spreadsheet Polska is an independent navigation site. It does not sell products, process orders or payments, or arrange shipping.</p></details>
+<details><summary>Will I pay VAT?</summary><p>Imports into Poland are generally subject to VAT at the standard 23% rate unless an exemption applies. How and when it is collected depends on the shipping route, so check the destination page.</p></details>
+<details><summary>Can I avoid customs charges?</summary><p>You should not try to avoid legitimate charges. Declare the correct value and contents, and use the destination's duty and tax estimates when comparing routes.</p></details>
+<details><summary>Why does a low price not mean a low total?</summary><p>International freight, VAT, duties and service fees can exceed the item price on cheap items. Compare the full estimated total.</p></details>
 </section>
 
-<section class="oopbuy-note">
-<img src="/favicon.png" alt="Oopbuy Spreadsheet Budget logo" />
-<p>Oopbuy Spreadsheet Budget is an independent directory. External data belongs to its respective destination pages.</p>
+<section class="pl-section pl-disc">
+<p class="pl-label">TRANSPARENCY</p>
+<h2>Independent navigation site</h2>
+<p>Kakobuy Spreadsheet Polska is an independent navigation site and does not sell products. It does not process payments, handle orders, operate warehouses, arrange shipping or provide refunds. Links lead to a third-party directory and Kakobuy destination pages. Prices, stock, images, sizing, fees, taxes and policies can change, so verify current details before you decide. Brand names and images belong to their respective owners. This site makes no claim of official partnership, authenticity or purchase protection. Tax and customs information here is general and not professional advice.</p>
 </section>
-<footer class="site-footer" aria-label="Oopbuy Spreadsheet Budget footer"><div class="footer-primary"><div class="footer-brand"><strong>Oopbuy Spreadsheet Budget</strong><p>Budget discovery routes for affordable categories, seasonal filters, and QC references.</p><a class="footer-cta" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy" rel="nofollow">Browse Oopbuy Finds →</a></div><div class="footer-column"><h2>Budget filters</h2><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;price=under-10" rel="nofollow">Under $10</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;price=under-20" rel="nofollow">Under $20</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=sneakers&amp;price=under-20" rel="nofollow">Budget Sneakers</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=hoodies&amp;season=winter" rel="nofollow">Winter Hoodies</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=tees&amp;season=summer" rel="nofollow">Summer Tees</a></div><div class="footer-column"><h2>Browse &amp; help</h2><a href="/">Home</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy" rel="nofollow">All Finds</a><a href="#featured-brands">Brands</a><a href="#how-to-order">Order checks</a><a href="/privacy-policy/">Privacy Policy</a></div></div><div class="footer-brands"><h2>Oopbuy Spreadsheet brand routes</h2><div><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=nike" rel="nofollow">Nike</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=adidas" rel="nofollow">adidas</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=jordan" rel="nofollow">Jordan</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=moncler" rel="nofollow">Moncler</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=off-white" rel="nofollow">Off-White</a></div></div><div class="footer-disclaimer"><p><strong>Independent discovery resource.</strong> Oopbuy Spreadsheet Budget does not sell goods or process payments, orders, warehouse inspections, shipping, refunds, or after-sales support.</p><p><strong>Check the full cost.</strong> Item prices, QC availability, shipping, taxes, fees, and policies can change on the external destination.</p></div><div class="footer-bottom"><span>© 2026 Oopbuy Spreadsheet Budget</span><a href="/privacy-policy/">Privacy &amp; data choices</a></div></footer>
+
+<footer class="pl-footer"><strong>Kakobuy Spreadsheet Polska</strong><span>Independent navigation site · © 2026</span><nav><a href="/">Home</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy">All Finds</a><a href="/privacy-policy/">Privacy Policy</a></nav></footer>
 </div>
