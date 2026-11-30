@@ -2,6 +2,7 @@
 title: "Kakobuy Spreadsheet Polska | Poland Shipping, VAT & Customs Guide + Budget Finds"
 description: "Independent Kakobuy spreadsheet navigation for buyers in Poland: budget, winter and brand shortcuts plus a plain-English guide to shipping, 23% VAT and customs checks."
 aside: false
+head: [["script", {"type": "application/ld+json"}, "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Does this site sell products or ship to Poland?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. Kakobuy Spreadsheet Polska is an independent navigation site. It does not sell products, process orders or payments, or arrange shipping.\"}}, {\"@type\": \"Question\", \"name\": \"Will I pay VAT?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Imports into Poland are generally subject to VAT at the standard 23% rate unless an exemption applies. How and when it is collected depends on the shipping route, so check the destination page.\"}}, {\"@type\": \"Question\", \"name\": \"Can I avoid customs charges?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"You should not try to avoid legitimate charges. Declare the correct value and contents, and use the destination's duty and tax estimates when comparing routes.\"}}, {\"@type\": \"Question\", \"name\": \"Why does a low price not mean a low total?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"International freight, VAT, duties and service fees can exceed the item price on cheap items. Compare the full estimated total.\"}}]}"]]
 ---
 <div class="pl-page">
 <header class="pl-hero">
@@ -9,7 +10,7 @@ aside: false
 <p class="pl-kicker">KAKOBUY SPREADSHEET · POLSKA</p>
 <h1>Kakobuy finds, planned around <em>Poland</em> delivery costs</h1>
 <p class="pl-lead">An independent navigation site for buyers in Poland. Open ready-made Kakobuy filters by budget, season and brand, then read the shipping, VAT and customs checklist below before you order anywhere.</p>
-<div class="pl-cta"><a class="pl-btn pl-primary" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy">Browse all Kakobuy finds ↗</a><a class="pl-btn" href="#poland-shipping">Poland shipping guide ↓</a></div>
+<div class="pl-cta"><a class="pl-btn pl-primary" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;utm_source=kakobuy_polska&amp;utm_medium=referral&amp;utm_campaign=hero" target="_blank" rel="nofollow sponsored noopener noreferrer">Browse all Kakobuy finds ↗</a><a class="pl-btn" href="#poland-shipping">Poland shipping guide ↓</a></div>
 <ul class="pl-facts"><li><b>23%</b><span>Poland standard VAT rate</span></li><li><b>USD</b><span>Item prices shown in dollars</span></li><li><b>0</b><span>Orders handled by this site</span></li></ul>
 </header>
 
@@ -18,18 +19,18 @@ aside: false
 <h2>Start from a budget or season</h2>
 <p class="pl-intro">Each tile opens the external product directory with the Kakobuy filter already applied. Filters combine with AND, so a tile such as Winter Jackets shows jackets suited to winter only.</p>
 <div class="pl-tiles">
-<a class="pl-tile" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;price=under-10"><span class="pl-num">01</span><strong>Under $10</strong><small>Cheapest first look</small></a>
-<a class="pl-tile" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;price=under-20"><span class="pl-num">02</span><strong>Under $20</strong><small>Everyday budget</small></a>
-<a class="pl-tile" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;price=under-30"><span class="pl-num">03</span><strong>Under $30</strong><small>Room for better pieces</small></a>
-<a class="pl-tile" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;category=jackets&amp;season=winter"><span class="pl-num">04</span><strong>Winter Jackets</strong><small>Polish winters are long</small></a>
-<a class="pl-tile" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;category=hoodies&amp;season=winter"><span class="pl-num">05</span><strong>Winter Hoodies</strong><small>Layering basics</small></a>
-<a class="pl-tile" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;category=sweaters&amp;season=autumn,winter"><span class="pl-num">06</span><strong>Sweaters</strong><small>Knitwear for autumn</small></a>
-<a class="pl-tile" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;category=sneakers&amp;price=under-30"><span class="pl-num">07</span><strong>Sneakers under $30</strong><small>Footwear on a budget</small></a>
-<a class="pl-tile" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;category=tees,shorts&amp;season=summer"><span class="pl-num">08</span><strong>Tees &amp; Shorts</strong><small>Summer wardrobe</small></a>
-<a class="pl-tile" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;category=bags"><span class="pl-num">09</span><strong>Bags</strong><small>Backpacks and carry</small></a>
-<a class="pl-tile" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;use=streetwear"><span class="pl-num">10</span><strong>Streetwear</strong><small>Everyday street looks</small></a>
-<a class="pl-tile" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;use=school"><span class="pl-num">11</span><strong>School &amp; Uni</strong><small>Backpacks, basics</small></a>
-<a class="pl-tile" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;sort=newest"><span class="pl-num">12</span><strong>Newest checked</strong><small>Recently re-checked prices</small></a>
+<a class="pl-tile" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;price=under-10&amp;utm_source=kakobuy_polska&amp;utm_medium=referral&amp;utm_campaign=shortcut" target="_blank" rel="nofollow sponsored noopener noreferrer"><span class="pl-num">01</span><strong>Under $10</strong><small>Cheapest first look</small></a>
+<a class="pl-tile" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;price=under-20&amp;utm_source=kakobuy_polska&amp;utm_medium=referral&amp;utm_campaign=shortcut" target="_blank" rel="nofollow sponsored noopener noreferrer"><span class="pl-num">02</span><strong>Under $20</strong><small>Everyday budget</small></a>
+<a class="pl-tile" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;price=under-30&amp;utm_source=kakobuy_polska&amp;utm_medium=referral&amp;utm_campaign=shortcut" target="_blank" rel="nofollow sponsored noopener noreferrer"><span class="pl-num">03</span><strong>Under $30</strong><small>Room for better pieces</small></a>
+<a class="pl-tile" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;category=jackets&amp;season=winter&amp;utm_source=kakobuy_polska&amp;utm_medium=referral&amp;utm_campaign=shortcut" target="_blank" rel="nofollow sponsored noopener noreferrer"><span class="pl-num">04</span><strong>Winter Jackets</strong><small>Polish winters are long</small></a>
+<a class="pl-tile" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;category=hoodies&amp;season=winter&amp;utm_source=kakobuy_polska&amp;utm_medium=referral&amp;utm_campaign=shortcut" target="_blank" rel="nofollow sponsored noopener noreferrer"><span class="pl-num">05</span><strong>Winter Hoodies</strong><small>Layering basics</small></a>
+<a class="pl-tile" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;category=sweaters&amp;season=autumn,winter&amp;utm_source=kakobuy_polska&amp;utm_medium=referral&amp;utm_campaign=shortcut" target="_blank" rel="nofollow sponsored noopener noreferrer"><span class="pl-num">06</span><strong>Sweaters</strong><small>Knitwear for autumn</small></a>
+<a class="pl-tile" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;category=sneakers&amp;price=under-30&amp;utm_source=kakobuy_polska&amp;utm_medium=referral&amp;utm_campaign=shortcut" target="_blank" rel="nofollow sponsored noopener noreferrer"><span class="pl-num">07</span><strong>Sneakers under $30</strong><small>Footwear on a budget</small></a>
+<a class="pl-tile" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;category=tees,shorts&amp;season=summer&amp;utm_source=kakobuy_polska&amp;utm_medium=referral&amp;utm_campaign=shortcut" target="_blank" rel="nofollow sponsored noopener noreferrer"><span class="pl-num">08</span><strong>Tees &amp; Shorts</strong><small>Summer wardrobe</small></a>
+<a class="pl-tile" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;category=bags&amp;utm_source=kakobuy_polska&amp;utm_medium=referral&amp;utm_campaign=shortcut" target="_blank" rel="nofollow sponsored noopener noreferrer"><span class="pl-num">09</span><strong>Bags</strong><small>Backpacks and carry</small></a>
+<a class="pl-tile" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;use=streetwear&amp;utm_source=kakobuy_polska&amp;utm_medium=referral&amp;utm_campaign=shortcut" target="_blank" rel="nofollow sponsored noopener noreferrer"><span class="pl-num">10</span><strong>Streetwear</strong><small>Everyday street looks</small></a>
+<a class="pl-tile" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;use=school&amp;utm_source=kakobuy_polska&amp;utm_medium=referral&amp;utm_campaign=shortcut" target="_blank" rel="nofollow sponsored noopener noreferrer"><span class="pl-num">11</span><strong>School &amp; Uni</strong><small>Backpacks, basics</small></a>
+<a class="pl-tile" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;sort=newest&amp;utm_source=kakobuy_polska&amp;utm_medium=referral&amp;utm_campaign=shortcut" target="_blank" rel="nofollow sponsored noopener noreferrer"><span class="pl-num">12</span><strong>Newest checked</strong><small>Recently re-checked prices</small></a>
 </div>
 </section>
 
@@ -52,10 +53,10 @@ aside: false
 <p class="pl-label">FOR POLISH WEATHER</p>
 <h2>Seasonal shortcuts</h2>
 <div class="pl-seasons">
-<a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;season=winter"><b>Winter</b><span>Coats, hoodies, knitwear</span></a>
-<a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;season=spring,autumn"><b>Spring &amp; Autumn</b><span>Shirts, light jackets, sneakers</span></a>
-<a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;season=summer"><b>Summer</b><span>Tees, shorts, sandals</span></a>
-<a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;season=all-season"><b>All-season</b><span>Bags, watches, accessories</span></a>
+<a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;season=winter&amp;utm_source=kakobuy_polska&amp;utm_medium=referral&amp;utm_campaign=season" target="_blank" rel="nofollow sponsored noopener noreferrer"><b>Winter</b><span>Coats, hoodies, knitwear</span></a>
+<a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;season=spring,autumn&amp;utm_source=kakobuy_polska&amp;utm_medium=referral&amp;utm_campaign=season" target="_blank" rel="nofollow sponsored noopener noreferrer"><b>Spring &amp; Autumn</b><span>Shirts, light jackets, sneakers</span></a>
+<a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;season=summer&amp;utm_source=kakobuy_polska&amp;utm_medium=referral&amp;utm_campaign=season" target="_blank" rel="nofollow sponsored noopener noreferrer"><b>Summer</b><span>Tees, shorts, sandals</span></a>
+<a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;season=all-season&amp;utm_source=kakobuy_polska&amp;utm_medium=referral&amp;utm_campaign=season" target="_blank" rel="nofollow sponsored noopener noreferrer"><b>All-season</b><span>Bags, watches, accessories</span></a>
 </div>
 <p class="pl-note">Season tags on the directory are derived from product sub-categories unless real season data is available, so treat them as a starting point.</p>
 </section>
@@ -65,16 +66,16 @@ aside: false
 <h2>Open a brand view</h2>
 <p class="pl-intro">Brand names are navigation labels only. They do not imply authorization, authenticity or endorsement.</p>
 <div class="pl-brands">
-<a class="pl-brand" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;brand=nike">Nike</a>
-<a class="pl-brand" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;brand=adidas">adidas</a>
-<a class="pl-brand" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;brand=jordan">Jordan</a>
-<a class="pl-brand" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;brand=stone-island">Stone Island</a>
-<a class="pl-brand" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;brand=off-white">Off-White</a>
-<a class="pl-brand" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;brand=moncler">Moncler</a>
-<a class="pl-brand" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;brand=Arc%27teryx">Arc'teryx</a>
-<a class="pl-brand" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;brand=eric-emanuel">Eric Emanuel</a>
-<a class="pl-brand" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;brand=burberry">Burberry</a>
-<a class="pl-brand" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;brand=prada">Prada</a>
+<a class="pl-brand" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;brand=nike&amp;utm_source=kakobuy_polska&amp;utm_medium=referral&amp;utm_campaign=brand" target="_blank" rel="nofollow sponsored noopener noreferrer">Nike</a>
+<a class="pl-brand" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;brand=adidas&amp;utm_source=kakobuy_polska&amp;utm_medium=referral&amp;utm_campaign=brand" target="_blank" rel="nofollow sponsored noopener noreferrer">adidas</a>
+<a class="pl-brand" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;brand=jordan&amp;utm_source=kakobuy_polska&amp;utm_medium=referral&amp;utm_campaign=brand" target="_blank" rel="nofollow sponsored noopener noreferrer">Jordan</a>
+<a class="pl-brand" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;brand=stone-island&amp;utm_source=kakobuy_polska&amp;utm_medium=referral&amp;utm_campaign=brand" target="_blank" rel="nofollow sponsored noopener noreferrer">Stone Island</a>
+<a class="pl-brand" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;brand=off-white&amp;utm_source=kakobuy_polska&amp;utm_medium=referral&amp;utm_campaign=brand" target="_blank" rel="nofollow sponsored noopener noreferrer">Off-White</a>
+<a class="pl-brand" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;brand=moncler&amp;utm_source=kakobuy_polska&amp;utm_medium=referral&amp;utm_campaign=brand" target="_blank" rel="nofollow sponsored noopener noreferrer">Moncler</a>
+<a class="pl-brand" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;brand=Arc%27teryx&amp;utm_source=kakobuy_polska&amp;utm_medium=referral&amp;utm_campaign=brand" target="_blank" rel="nofollow sponsored noopener noreferrer">Arc'teryx</a>
+<a class="pl-brand" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;brand=eric-emanuel&amp;utm_source=kakobuy_polska&amp;utm_medium=referral&amp;utm_campaign=brand" target="_blank" rel="nofollow sponsored noopener noreferrer">Eric Emanuel</a>
+<a class="pl-brand" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;brand=burberry&amp;utm_source=kakobuy_polska&amp;utm_medium=referral&amp;utm_campaign=brand" target="_blank" rel="nofollow sponsored noopener noreferrer">Burberry</a>
+<a class="pl-brand" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;brand=prada&amp;utm_source=kakobuy_polska&amp;utm_medium=referral&amp;utm_campaign=brand" target="_blank" rel="nofollow sponsored noopener noreferrer">Prada</a>
 </div>
 </section>
 
@@ -103,5 +104,5 @@ aside: false
 <p>Kakobuy Spreadsheet Polska is an independent navigation site and does not sell products. It does not process payments, handle orders, operate warehouses, arrange shipping or provide refunds. Links lead to a third-party directory and Kakobuy destination pages. Prices, stock, images, sizing, fees, taxes and policies can change, so verify current details before you decide. Brand names and images belong to their respective owners. This site makes no claim of official partnership, authenticity or purchase protection. Tax and customs information here is general and not professional advice.</p>
 </section>
 
-<footer class="pl-footer"><strong>Kakobuy Spreadsheet Polska</strong><span>Independent navigation site · © 2026</span><nav><a href="/">Home</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy">All Finds</a><a href="/privacy-policy/">Privacy Policy</a></nav></footer>
+<footer class="pl-footer"><strong>Kakobuy Spreadsheet Polska</strong><span>Independent navigation site · © 2026</span><nav><a href="/">Home</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;utm_source=kakobuy_polska&amp;utm_medium=referral&amp;utm_campaign=footer" target="_blank" rel="nofollow sponsored noopener noreferrer">All Finds</a><a href="/privacy-policy">Privacy Policy</a></nav></footer>
 </div>

@@ -1,6 +1,7 @@
 ---
-title: Kakobuy Spreadsheet Polska Privacy Policy
-description: Privacy Policy for Kakobuy Spreadsheet Polska, an independent navigation site.
+title: "Privacy Policy | Kakobuy Spreadsheet Polska"
+description: "Privacy Policy for Kakobuy Spreadsheet Polska, an independent navigation site."
+aside: false
 ---
 # Privacy Policy
 
