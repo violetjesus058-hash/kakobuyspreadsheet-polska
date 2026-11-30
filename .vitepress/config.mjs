@@ -53,6 +53,7 @@ export default defineConfig({
       { text: "Winter", link: "https://productsite-8wf.pages.dev/?view=styles&platform=kakobuy&season=winter&utm_source=kakobuy_polska&utm_medium=referral&utm_campaign=nav", target: '_blank', rel: 'nofollow sponsored noopener noreferrer' },
       { text: "Brands", link: "/#brands" },
       { text: "All Finds", link: "https://productsite-8wf.pages.dev/?view=styles&platform=kakobuy&utm_source=kakobuy_polska&utm_medium=referral&utm_campaign=nav", target: '_blank', rel: 'nofollow sponsored noopener noreferrer' },
+      { text: "Guide", link: "/guide" },
       { text: "Privacy", link: "/privacy-policy" }
     ],
     sidebar: false,

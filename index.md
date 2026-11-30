@@ -104,5 +104,12 @@ head: [["script", {"type": "application/ld+json"}, "{\"@context\": \"https://sch
 <p>Kakobuy Spreadsheet Polska is an independent navigation site and does not sell products. It does not process payments, handle orders, operate warehouses, arrange shipping or provide refunds. Links lead to a third-party directory and Kakobuy destination pages. Prices, stock, images, sizing, fees, taxes and policies can change, so verify current details before you decide. Brand names and images belong to their respective owners. This site makes no claim of official partnership, authenticity or purchase protection. Tax and customs information here is general and not professional advice.</p>
 </section>
 
-<footer class="pl-footer"><strong>Kakobuy Spreadsheet Polska</strong><span>Independent navigation site · © 2026</span><nav><a href="/">Home</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;utm_source=kakobuy_polska&amp;utm_medium=referral&amp;utm_campaign=footer" target="_blank" rel="nofollow sponsored noopener noreferrer">All Finds</a><a href="/privacy-policy">Privacy Policy</a></nav></footer>
+<section class="gd-teaser gd gd-serif" id="how-it-works">
+<h2>How a shopping agent works</h2>
+<p>New to buying from China through an agent? Here is the whole route in four steps, from pasting a link to a parcel arriving in Poland.</p>
+<ol class="gd-steps"><li><b>Paste the link</b><span>Copy the product link from the Chinese marketplace (for example Taobao, Weidian or 1688) into the agent and pick size and colour. The agent places the order for you.</span></li><li><b>It arrives at the warehouse</b><span>The seller ships inside China to the agent's warehouse. You pay the item price plus China domestic shipping first.</span></li><li><b>Check the QC photos</b><span>The warehouse takes photos of what arrived. Compare them with the listing and decide whether to keep, exchange or return, following that platform's rules.</span></li><li><b>Consolidate and ship abroad</b><span>Once everything has arrived you choose a shipping line, pay international shipping, and the items go out in one parcel.</span></li></ol>
+<p class="gd-more"><a href="/guide">Read the full beginner guide: shipping, customs, perks and FAQ →</a></p>
+</section>
+
+<footer class="pl-footer"><strong>Kakobuy Spreadsheet Polska</strong><span>Independent navigation site · © 2026</span><nav><a href="/">Home</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;utm_source=kakobuy_polska&amp;utm_medium=referral&amp;utm_campaign=footer" target="_blank" rel="nofollow sponsored noopener noreferrer">All Finds</a><a href="/guide">Beginner Guide</a><a href="/privacy-policy">Privacy Policy</a></nav></footer>
 </div>
