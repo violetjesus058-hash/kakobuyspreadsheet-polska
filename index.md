@@ -8,7 +8,7 @@ head: [["script", {"type": "application/ld+json"}, "{\"@context\": \"https://sch
 <header class="pl-hero">
 <div class="pl-flag" aria-hidden="true"><i></i><i></i></div>
 <p class="pl-kicker">KAKOBUY SPREADSHEET · POLSKA</p>
-<h1>Kakobuy finds, planned around <em>Poland</em> delivery costs</h1>
+<h1>Kakobuy Spreadsheet Polska: finds planned around <em>Poland</em> delivery costs</h1>
 <p class="pl-lead">An independent navigation site for buyers in Poland. Open ready-made Kakobuy filters by budget, season and brand, then read the shipping, VAT and customs checklist below before you order anywhere.</p>
 <div class="pl-cta"><a class="pl-btn pl-primary" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;utm_source=kakobuy_polska&amp;utm_medium=referral&amp;utm_campaign=hero" target="_blank" rel="nofollow sponsored noopener noreferrer">Browse all Kakobuy finds ↗</a><a class="pl-btn" href="#poland-shipping">Poland shipping guide ↓</a></div>
 <ul class="pl-facts"><li><b>23%</b><span>Poland standard VAT rate</span></li><li><b>USD</b><span>Item prices shown in dollars</span></li><li><b>0</b><span>Orders handled by this site</span></li></ul>
