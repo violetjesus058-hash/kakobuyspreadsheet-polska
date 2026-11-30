@@ -104,6 +104,17 @@ head: [["script", {"type": "application/ld+json"}, "{\"@context\": \"https://sch
 <p>Kakobuy Spreadsheet Polska is an independent navigation site and does not sell products. It does not process payments, handle orders, operate warehouses, arrange shipping or provide refunds. Links lead to a third-party directory and Kakobuy destination pages. Prices, stock, images, sizing, fees, taxes and policies can change, so verify current details before you decide. Brand names and images belong to their respective owners. This site makes no claim of official partnership, authenticity or purchase protection. Tax and customs information here is general and not professional advice.</p>
 </section>
 
+<section class="gd-comm gd gd-serif" id="community">
+<h2>Community and support</h2>
+<p>Looking for a specific product, or need a hand after you have ordered? Join our Discord community and ask.</p>
+<div class="gd-cards">
+<div><b>Find a product</b><span>Tell us what you are after, with a budget and size, and get pointers to the right category or filter.</span></div>
+<div><b>After-sales questions</b><span>Talk through a QC photo, an exchange, a delayed parcel or a customs notice with people who have been through it.</span></div>
+<div><b>Shipping and cost</b><span>Ask how weight, lines and consolidation work before you pay for international shipping.</span></div>
+</div>
+<p class="gd-cta"><a class="gd-btn" href="https://discord.gg/jtc399kUQV" target="_blank" rel="nofollow noopener noreferrer">Join the Discord community ↗</a></p>
+<p class="gd-small">The Discord is a community space. We cannot see your orders, issue refunds or speak for any shopping agent. For an order-specific issue, contact the platform's own support first, and never post passwords, payment details or your full address.</p>
+</section>
 <section class="gd-teaser gd gd-serif" id="how-it-works">
 <h2>How a shopping agent works</h2>
 <p>New to buying from China through an agent? Here is the whole route in four steps, from pasting a link to a parcel arriving in Poland.</p>
@@ -111,5 +122,5 @@ head: [["script", {"type": "application/ld+json"}, "{\"@context\": \"https://sch
 <p class="gd-more"><a href="/guide">Read the full beginner guide: shipping, customs, perks and FAQ →</a></p>
 </section>
 
-<footer class="pl-footer"><strong>Kakobuy Spreadsheet Polska</strong><span>Independent navigation site · © 2026</span><nav><a href="/">Home</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;utm_source=kakobuy_polska&amp;utm_medium=referral&amp;utm_campaign=footer" target="_blank" rel="nofollow sponsored noopener noreferrer">All Finds</a><a href="/guide">Beginner Guide</a><a href="/privacy-policy">Privacy Policy</a></nav></footer>
+<footer class="pl-footer"><strong>Kakobuy Spreadsheet Polska</strong><span>Independent navigation site · © 2026</span><nav><a href="/">Home</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=kakobuy&amp;utm_source=kakobuy_polska&amp;utm_medium=referral&amp;utm_campaign=footer" target="_blank" rel="nofollow sponsored noopener noreferrer">All Finds</a><a href="/guide">Beginner Guide</a><a href="https://discord.gg/jtc399kUQV" target="_blank" rel="nofollow noopener noreferrer">Discord</a><a href="/privacy-policy">Privacy Policy</a></nav></footer>
 </div>
