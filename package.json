@@ -1,7 +1,7 @@
 {
   "name": "kakobuyspreadsheet-polska",
   "version": "1.0.0",
-  "description": "Independent Kakobuy spreadsheet navigation for buyers in Poland: budget, winter and brand shortcuts plus a plain-English guide to shipping, 23% VAT and customs checks.",
+  "description": "Independent Kakobuy spreadsheet for buyers in Poland (2027): budget, winter and designer-style shortcuts plus a plain-English guide to shipping, 23% VAT, customs and QC photos.",
   "type": "module",
   "scripts": {
     "dev": "vitepress dev",

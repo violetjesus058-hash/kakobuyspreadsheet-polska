@@ -1,8 +1,8 @@
 import { defineConfig } from 'vitepress'
 const hostname = 'https://kakobuyspreadsheet-polska.com'
 const siteName = "Kakobuy Spreadsheet Polska"
-const siteTitle = "Kakobuy Spreadsheet Polska | Poland Shipping, VAT & Customs Guide + Budget Finds"
-const siteDescription = "Independent Kakobuy spreadsheet navigation for buyers in Poland: budget, winter and brand shortcuts plus a plain-English guide to shipping, 23% VAT and customs checks."
+const siteTitle = "Kakobuy Spreadsheet Polska 2027: Poland Shipping & VAT Guide"
+const siteDescription = "Independent Kakobuy spreadsheet for buyers in Poland (2027): budget, winter and designer-style shortcuts plus a plain-English guide to shipping, 23% VAT, customs and QC photos."
 
 // Canonical policy: root is "/", every other page has NO trailing slash
 // (matches cleanUrls output, sitemap entries and Cloudflare Pages serving).
