@@ -35,6 +35,9 @@ export default defineConfig({
     const url = hostname + pagePath(pageData.relativePath)
     const desc = pageData.frontmatter.description || description || siteDescription
     return [
+      ...(pageData.relativePath === 'index.md'
+        ? [['meta', { name: 'google-site-verification', content: 'D1XF63rD_BbMoh2AWdIy5BtAxBpdIV5duDBfpVv9usM' }]]
+        : []),
       ['link', { rel: 'canonical', href: url }],
       ['meta', { property: 'og:title', content: title }],
       ['meta', { property: 'og:description', content: desc }],
